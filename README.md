@@ -34,4 +34,4 @@
   <a href="https://www.youtube.com/@JahongirmirzoKodirov">YouTube</a>
 </p>
 
-<p align="center"><sub>Uzbek (native) · English (proficient) · Russian (conversational)<br>The activity board is rebuilt every night by GitHub Actions.</sub></p>
+<p align="center"><sub>Uzbek (native) · English (proficient) · Russian (proficient)<br>The activity board is rebuilt every night by GitHub Actions.</sub></p>
