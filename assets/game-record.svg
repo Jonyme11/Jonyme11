@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330" role="img" aria-labelledby="t">
+  <title id="t">Game record: experience at Master SAT, BCG via Forage, Trevolution Group and ANN Logistics; trophies from olympiads and competitions</title>
+  <defs>
+    <style>
+      .serif{font-family:Georgia,'Times New Roman',serif}
+      .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .mono{font-family:Consolas,'SFMono-Regular',Menlo,'Courier New',monospace}
+      .glyph{font-family:'Segoe UI Symbol','DejaVu Sans','Noto Sans Symbols 2','Apple Symbols',serif}
+      .mv{opacity:0;animation:in .5s ease-out forwards}
+      .m2{animation-delay:.3s}.m3{animation-delay:.6s}.m4{animation-delay:.9s}
+      @keyframes in{to{opacity:1}}
+    </style>
+  </defs>
+  <rect width="840" height="330" rx="16" fill="#14120F"/>
+  <rect x="0.5" y="0.5" width="839" height="329" rx="15.5" fill="none" stroke="#3A342C"/>
+
+  <!-- left: experience as a move list -->
+  <text x="24" y="34" class="sans" font-size="12" letter-spacing="3" fill="#D4AF37">GAME RECORD</text>
+  <line x1="24" y1="48" x2="500" y2="48" stroke="#3A342C"/>
+
+  <g class="mv m4" transform="translate(24,58)">
+    <text x="0" y="18" class="mono" font-size="14" fill="#D4AF37">4.</text>
+    <text x="34" y="18" class="sans" font-size="15" fill="#EDE4D3">ANN Logistics <tspan fill="#5DCAA5" font-size="12">● now</tspan></text>
+    <text x="34" y="37" class="sans" font-size="12" fill="#A89F8E">Logistics update operator · Nov 2026 – present</text>
+    <text x="34" y="54" class="sans" font-size="12" fill="#7D7466">Shipment tracking, ETAs, driver and broker updates</text>
+  </g>
+  <g class="mv m3" transform="translate(24,124)">
+    <text x="0" y="18" class="mono" font-size="14" fill="#D4AF37">3.</text>
+    <text x="34" y="18" class="sans" font-size="15" fill="#EDE4D3">Trevolution Group <tspan fill="#5DCAA5" font-size="12" class="mono">!!</tspan></text>
+    <text x="34" y="37" class="sans" font-size="12" fill="#A89F8E">Travel agent, US and Canada · May – Sep 2026</text>
+    <text x="34" y="54" class="sans" font-size="12" fill="#7D7466">$10,279 gross profit in 4 months, +254% monthly growth</text>
+  </g>
+  <g class="mv m2" transform="translate(24,190)">
+    <text x="0" y="18" class="mono" font-size="14" fill="#D4AF37">2.</text>
+    <text x="34" y="18" class="sans" font-size="15" fill="#EDE4D3">BCG Data Science simulation</text>
+    <text x="34" y="37" class="sans" font-size="12" fill="#A89F8E">via Forage · Jan 2026</text>
+    <text x="34" y="54" class="sans" font-size="12" fill="#7D7466">Churn analysis for PowerCo with Pandas and a random forest</text>
+  </g>
+  <g class="mv m1" transform="translate(24,256)">
+    <text x="0" y="18" class="mono" font-size="14" fill="#D4AF37">1.</text>
+    <text x="34" y="18" class="sans" font-size="15" fill="#EDE4D3">Master SAT</text>
+    <text x="34" y="37" class="sans" font-size="12" fill="#A89F8E">Support teacher · until May 2025</text>
+    <text x="34" y="54" class="sans" font-size="12" fill="#7D7466">Taught SAT math to 40+ students</text>
+  </g>
+
+  <!-- right: trophies as captured pieces -->
+  <rect x="524" y="20" width="292" height="290" rx="12" fill="#1E1B17" stroke="#3A342C"/>
+  <text x="544" y="46" class="sans" font-size="12" letter-spacing="3" fill="#D4AF37">TROPHIES</text>
+
+  <g class="sans">
+    <text x="544" y="86" class="glyph" font-size="22" fill="#D4AF37">♚</text>
+    <text x="576" y="78" font-size="14" fill="#EDE4D3">1st place</text>
+    <text x="576" y="95" font-size="12" fill="#A89F8E">National Geography Olympiad</text>
+
+    <text x="544" y="134" class="glyph" font-size="22" fill="#EDE4D3">♛</text>
+    <text x="576" y="126" font-size="14" fill="#EDE4D3">Top 10</text>
+    <text x="576" y="143" font-size="12" fill="#A89F8E">Int'l Economics Olympiad, 2023</text>
+
+    <text x="544" y="182" class="glyph" font-size="22" fill="#EDE4D3">♜</text>
+    <text x="576" y="174" font-size="14" fill="#EDE4D3">Team lead</text>
+    <text x="576" y="191" font-size="12" fill="#A89F8E">SQB Hackathon 2026</text>
+
+    <text x="544" y="230" class="glyph" font-size="22" fill="#EDE4D3">♝</text>
+    <text x="576" y="222" font-size="14" fill="#EDE4D3">Semi-finalist</text>
+    <text x="576" y="239" font-size="12" fill="#A89F8E">Climate Science Olympiad, 2023</text>
+
+    <text x="544" y="278" class="glyph" font-size="22" fill="#EDE4D3">♞</text>
+    <text x="576" y="270" font-size="14" fill="#EDE4D3">Participant</text>
+    <text x="576" y="287" font-size="12" fill="#A89F8E">Wharton Investment Competition, 2024</text>
+  </g>
+</svg>

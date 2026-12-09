@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="280" viewBox="0 0 840 280" role="img" aria-labelledby="t d">
+  <title id="t">Jahongirmirzo Kodirov — Every move counts</title>
+  <desc id="d">Computer Science student at Westminster International University in Tashkent. A knight hops across a chessboard.</desc>
+  <defs>
+    <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#14120F"/>
+      <rect width="1" height="1" fill="#1A1814"/>
+    </pattern>
+    <style>
+      .serif{font-family:Georgia,'Times New Roman',serif}
+      .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .mono{font-family:Consolas,'SFMono-Regular',Menlo,'Courier New',monospace}
+      .glyph{font-family:'Segoe UI Symbol','DejaVu Sans','Noto Sans Symbols 2','Apple Symbols',serif}
+      .line{opacity:0;animation:cycle 9s infinite}
+      .l2{animation-delay:3s}.l3{animation-delay:6s}
+      @keyframes cycle{0%{opacity:0}4%{opacity:1}30%{opacity:1}34%{opacity:0}100%{opacity:0}}
+      .caret{animation:blink 1.1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="840" height="280" rx="16" fill="url(#grain)"/>
+  <rect x="0.5" y="0.5" width="839" height="279" rx="15.5" fill="none" stroke="#3A342C"/>
+
+  <!-- left: identity -->
+  <text x="44" y="62" class="sans" font-size="12" letter-spacing="3" fill="#D4AF37">WHITE TO MOVE</text>
+  <text x="44" y="112" class="serif" font-size="40" fill="#EDE4D3">Jahongirmirzo Kodirov</text>
+  <text x="44" y="146" class="serif" font-size="22" font-style="italic" fill="#D4AF37">Every move counts.</text>
+  <text x="44" y="180" class="sans" font-size="14" fill="#A89F8E">BSc Computer Science · Westminster International University in Tashkent</text>
+  <text x="44" y="200" class="sans" font-size="14" fill="#A89F8E">Class of 2029 · Full state scholarship · Tashkent, Uzbekistan</text>
+
+  <rect x="44" y="220" width="500" height="32" rx="6" fill="#1E1B17" stroke="#3A342C"/>
+  <g class="mono" font-size="13">
+    <text x="58" y="241" class="line l1"><tspan fill="#D4AF37">1. e4</tspan><tspan fill="#EDE4D3">  Python · FastAPI · React · Supabase</tspan></text>
+    <text x="58" y="241" class="line l2"><tspan fill="#D4AF37">2. Nf3</tspan><tspan fill="#EDE4D3"> Team lead, SQB Hackathon 2026</tspan></text>
+    <text x="58" y="241" class="line l3"><tspan fill="#D4AF37">3. O-O</tspan><tspan fill="#EDE4D3"> data · backend · AI tools</tspan></text>
+  </g>
+  <rect x="528" y="229" width="7" height="14" fill="#D4AF37" class="caret"/>
+
+  <!-- right: board 8x8, 24px squares, origin (608,44) -->
+  <g transform="translate(608,44)">
+    <rect x="-6" y="-6" width="204" height="204" rx="6" fill="#0E0C0A" stroke="#3A342C"/>
+    <g id="sq">
+      <!-- rank rows: light squares when (file+rank) odd -->
+      <g fill="#4A3F31">
+        <rect x="0" y="0" width="192" height="192"/>
+      </g>
+      <g fill="#2A2520">
+        <rect x="24" y="0" width="24" height="24"/><rect x="72" y="0" width="24" height="24"/><rect x="120" y="0" width="24" height="24"/><rect x="168" y="0" width="24" height="24"/>
+        <rect x="0" y="24" width="24" height="24"/><rect x="48" y="24" width="24" height="24"/><rect x="96" y="24" width="24" height="24"/><rect x="144" y="24" width="24" height="24"/>
+        <rect x="24" y="48" width="24" height="24"/><rect x="72" y="48" width="24" height="24"/><rect x="120" y="48" width="24" height="24"/><rect x="168" y="48" width="24" height="24"/>
+        <rect x="0" y="72" width="24" height="24"/><rect x="48" y="72" width="24" height="24"/><rect x="96" y="72" width="24" height="24"/><rect x="144" y="72" width="24" height="24"/>
+        <rect x="24" y="96" width="24" height="24"/><rect x="72" y="96" width="24" height="24"/><rect x="120" y="96" width="24" height="24"/><rect x="168" y="96" width="24" height="24"/>
+        <rect x="0" y="120" width="24" height="24"/><rect x="48" y="120" width="24" height="24"/><rect x="96" y="120" width="24" height="24"/><rect x="144" y="120" width="24" height="24"/>
+        <rect x="24" y="144" width="24" height="24"/><rect x="72" y="144" width="24" height="24"/><rect x="120" y="144" width="24" height="24"/><rect x="168" y="144" width="24" height="24"/>
+        <rect x="0" y="168" width="24" height="24"/><rect x="48" y="168" width="24" height="24"/><rect x="96" y="168" width="24" height="24"/><rect x="144" y="168" width="24" height="24"/>
+      </g>
+    </g>
+
+    <!-- move highlight that follows the knight -->
+    <rect width="24" height="24" fill="#D4AF37" opacity="0.28">
+      <animate attributeName="x" values="144;120;96;72;144" keyTimes="0;0.25;0.5;0.75;1" dur="8s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="168;120;72;24;168" keyTimes="0;0.25;0.5;0.75;1" dur="8s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- static pieces -->
+    <g class="glyph" font-size="20" text-anchor="middle">
+      <text x="12" y="19" fill="#0B0A08" stroke="#D4AF37" stroke-width="0.6">♜</text>
+      <text x="108" y="19" fill="#0B0A08" stroke="#D4AF37" stroke-width="0.6">♚</text>
+      <text x="180" y="19" fill="#0B0A08" stroke="#D4AF37" stroke-width="0.6">♜</text>
+      <text x="60" y="67" fill="#0B0A08" stroke="#D4AF37" stroke-width="0.6">♝</text>
+      <text x="108" y="115" fill="#EDE4D3">♙</text>
+      <text x="60" y="115" fill="#EDE4D3">♝</text>
+      <text x="108" y="187" fill="#EDE4D3">♚</text>
+      <text x="12" y="187" fill="#EDE4D3">♜</text>
+    </g>
+
+    <!-- knight hopping g1 → f3 → e5 → d7 -->
+    <g class="glyph" font-size="21" text-anchor="middle">
+      <text x="156" y="187" fill="#EDE4D3" stroke="#14120F" stroke-width="0.4">♞
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0;0,0;-24,-48;-24,-48;-48,-96;-48,-96;-72,-144;-72,-144;0,0"
+          keyTimes="0;0.2;0.25;0.45;0.5;0.7;0.75;0.95;1" dur="8s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- coordinates -->
+    <g class="sans" font-size="9" fill="#7D7466">
+      <text x="10" y="205">a</text><text x="34" y="205">b</text><text x="58" y="205">c</text><text x="82" y="205">d</text>
+      <text x="106" y="205">e</text><text x="130" y="205">f</text><text x="154" y="205">g</text><text x="178" y="205">h</text>
+      <text x="-14" y="16">8</text><text x="-14" y="40">7</text><text x="-14" y="64">6</text><text x="-14" y="88">5</text>
+      <text x="-14" y="112">4</text><text x="-14" y="136">3</text><text x="-14" y="160">2</text><text x="-14" y="184">1</text>
+    </g>
+  </g>
+</svg>

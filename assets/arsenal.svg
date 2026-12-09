@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-labelledby="t">
+  <title id="t">Arsenal: Python, FastAPI, React and TypeScript, Pandas and NumPy, SQL and Supabase, data visualisation</title>
+  <defs>
+    <style>
+      .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .mono{font-family:Consolas,'SFMono-Regular',Menlo,'Courier New',monospace}
+      .glyph{font-family:'Segoe UI Symbol','DejaVu Sans','Noto Sans Symbols 2','Apple Symbols',serif}
+      .p{transition:none;animation:lift 6s ease-in-out infinite}
+      .p2{animation-delay:1s}.p3{animation-delay:2s}.p4{animation-delay:3s}.p5{animation-delay:4s}.p6{animation-delay:5s}
+      @keyframes lift{0%,10%,100%{transform:translateY(0)}5%{transform:translateY(-6px)}}
+    </style>
+  </defs>
+  <rect width="840" height="190" rx="16" fill="#14120F"/>
+  <rect x="0.5" y="0.5" width="839" height="189" rx="15.5" fill="none" stroke="#3A342C"/>
+  <text x="24" y="34" class="sans" font-size="12" letter-spacing="3" fill="#D4AF37">ARSENAL</text>
+  <text x="816" y="34" class="sans" font-size="12" fill="#7D7466" text-anchor="end">each piece, a tool</text>
+
+  <!-- 6 squares, 124 wide, 8 gap: 6*124+5*8 = 784, start x=28 -->
+  <g class="sans" text-anchor="middle">
+    <rect x="28" y="50" width="124" height="120" rx="8" fill="#4A3F31"/>
+    <text x="90" y="112" class="glyph p p1" font-size="46" fill="#EDE4D3">♚</text>
+    <text x="90" y="140" font-size="14" fill="#EDE4D3">Python</text>
+    <text x="90" y="158" font-size="11" fill="#D9CDB6">the king</text>
+
+    <rect x="160" y="50" width="124" height="120" rx="8" fill="#2A2520"/>
+    <text x="222" y="112" class="glyph p p2" font-size="46" fill="#EDE4D3">♛</text>
+    <text x="222" y="140" font-size="14" fill="#EDE4D3">FastAPI</text>
+    <text x="222" y="158" font-size="11" fill="#A89F8E">backend</text>
+
+    <rect x="292" y="50" width="124" height="120" rx="8" fill="#4A3F31"/>
+    <text x="354" y="112" class="glyph p p3" font-size="46" fill="#EDE4D3">♜</text>
+    <text x="354" y="140" font-size="14" fill="#EDE4D3">SQL · Supabase</text>
+    <text x="354" y="158" font-size="11" fill="#D9CDB6">data</text>
+
+    <rect x="424" y="50" width="124" height="120" rx="8" fill="#2A2520"/>
+    <text x="486" y="112" class="glyph p p4" font-size="46" fill="#EDE4D3">♝</text>
+    <text x="486" y="140" font-size="14" fill="#EDE4D3">React · TS</text>
+    <text x="486" y="158" font-size="11" fill="#A89F8E">frontend</text>
+
+    <rect x="556" y="50" width="124" height="120" rx="8" fill="#4A3F31"/>
+    <text x="618" y="112" class="glyph p p5" font-size="46" fill="#EDE4D3">♞</text>
+    <text x="618" y="140" font-size="14" fill="#EDE4D3">Pandas · NumPy</text>
+    <text x="618" y="158" font-size="11" fill="#D9CDB6">analysis</text>
+
+    <rect x="688" y="50" width="124" height="120" rx="8" fill="#2A2520"/>
+    <text x="750" y="112" class="glyph p p6" font-size="46" fill="#EDE4D3">♙</text>
+    <text x="750" y="140" font-size="14" fill="#EDE4D3">Data viz · Excel</text>
+    <text x="750" y="158" font-size="11" fill="#A89F8E">reporting</text>
+  </g>
+</svg>
